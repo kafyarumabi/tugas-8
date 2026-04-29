@@ -1,0 +1,112 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #000305, #01050e);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 450px;
+  background: rgb(245, 244, 244);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f2937;
+  font-size: 24px;
+}
+
+form input,
+form select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #a80e0e;
+  box-shadow: 0px 0px 0px 3px rgba(37, 99, 235, 0.2);
+}
+
+form button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: #d30b0b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #f9fafb;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #111827;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.edit,
+.delete {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.edit {
+  background: #f59e0b;
+  color: white;
+}
+
+.edit:hover {
+  background: #d97706;
+}
+
+.delete {
+  background: #dc2626;
+  color: white;
+}
+
+.delete:hover {
+  background: #b91c1c;
+}
